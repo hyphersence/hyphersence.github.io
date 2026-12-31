@@ -102,6 +102,16 @@
     padding: 18px 18px 16px;
     box-shadow: var(--shadow);
   }
+  .card-img {
+    display: block;
+    width: calc(100% + 36px);
+    margin: -18px -18px 14px;
+    height: auto;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 21px 21px 0 0;
+    background: var(--bg2);
+  }
   .card-top {
     display: flex; align-items: center; justify-content: space-between;
     gap: 10px;
@@ -144,6 +154,10 @@
   }
   .price {
     margin: auto 0 12px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 2px 6px;
     font-size: 14px;
     color: var(--ink);
   }
@@ -155,6 +169,33 @@
     font-size: 12px;
     color: var(--ink-soft);
     margin-left: 2px;
+  }
+  .price .was {
+    color: #c94a3a;
+    font-size: 13px;
+    white-space: nowrap;
+  }
+  .price .was s {
+    text-decoration: line-through;
+    text-decoration-thickness: 1.5px;
+  }
+  .price .arrow {
+    color: #c94a3a;
+    font-size: 13px;
+  }
+  .price .now {
+    white-space: nowrap;
+  }
+  .price .off {
+    align-self: center;
+    background: var(--accent-deep);
+    color: #fff;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 1.45;
+    padding: 1px 8px;
+    border-radius: 999px;
+    white-space: nowrap;
   }
   a.btn {
     display: block;
@@ -226,6 +267,7 @@
     <section class="grid" aria-label="추천 상품 8종">
 
       <article class="card">
+        <img class="card-img" src="img/dental-chew.jpg" alt="강아지 덴탈껌 일러스트 — 접시에 담긴 민트색·크림색 뼈 모양 덴탈껌" width="800" height="600" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="icon" aria-hidden="true">
             <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -237,11 +279,12 @@
         <h2>양치하개 강아지 덴탈껌 24p</h2>
         <p class="opt">덴탈케어 · 360g · 1개</p>
         <p class="why">양치가 어려운 강아지에게 한 개씩 챙겨 주는 덴탈껌.</p>
-        <p class="price"><strong>9,730</strong>원 <span class="basis">기준</span></p>
+        <p class="price"><span class="was">원래 <s>13,500원</s></span><span class="arrow" aria-hidden="true">→</span><span class="now"><strong>9,730</strong>원</span> <span class="basis">기준</span> <span class="off">28% 할인</span></p>
         <a class="btn" href="https://link.coupang.com/a/jSaKyas180" target="_blank" rel="nofollow sponsored noopener">쿠팡에서 보기</a>
       </article>
 
       <article class="card">
+        <img class="card-img" src="img/pad.jpg" alt="배변패드 일러스트 — 겹쳐 놓은 흰색 사각 배변패드" width="800" height="600" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="icon" aria-hidden="true">
             <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -254,11 +297,12 @@
         <h2>탐사 실속형 배변패드</h2>
         <p class="opt">50 × 40 cm · 100개입 · 1개</p>
         <p class="why">매일 쓰는 배변패드, 100개입 실속형.</p>
-        <p class="price"><strong>6,190</strong>원 <span class="basis">기준</span></p>
+        <p class="price"><span class="was">원래 <s>10,490원</s></span><span class="arrow" aria-hidden="true">→</span><span class="now"><strong>6,190</strong>원</span> <span class="basis">기준</span> <span class="off">40% 할인</span></p>
         <a class="btn" href="https://link.coupang.com/a/jSaMQ9K0zY" target="_blank" rel="nofollow sponsored noopener">쿠팡에서 보기</a>
       </article>
 
       <article class="card">
+        <img class="card-img" src="img/carrot.jpg" alt="당근 모양 밧줄 장난감 일러스트 — 초록 잎이 달린 주황색 당근 세 개" width="800" height="600" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="icon" aria-hidden="true">
             <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -271,11 +315,12 @@
         <h2>코멧 펫 당근 실타래 장난감</h2>
         <p class="opt">오렌지 · 3개</p>
         <p class="why">물고 당기고 굴리며 노는 당근 모양 실타래.</p>
-        <p class="price"><strong>3,140</strong>원 <span class="basis">기준</span></p>
+        <p class="price"><span class="was">원래 <s>3,960원</s></span><span class="arrow" aria-hidden="true">→</span><span class="now"><strong>3,140</strong>원</span> <span class="basis">기준</span> <span class="off">21% 할인</span></p>
         <a class="btn" href="https://link.coupang.com/a/jSaIaclubQ" target="_blank" rel="nofollow sponsored noopener">쿠팡에서 보기</a>
       </article>
 
       <article class="card">
+        <img class="card-img" src="img/harness.jpg" alt="곰돌이 하네스와 리드줄 일러스트 — 베이지색 하네스와 목줄" width="800" height="600" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="icon" aria-hidden="true">
             <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -294,6 +339,7 @@
       </article>
 
       <article class="card">
+        <img class="card-img" src="img/cat-wand.jpg" alt="고양이 낚시대 장난감 일러스트 — 빨간 낚시대와 줄 끝의 나비·깃털" width="800" height="600" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="icon" aria-hidden="true">
             <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -312,6 +358,7 @@
       </article>
 
       <article class="card">
+        <img class="card-img" src="img/scratcher.jpg" alt="커브형 스크래쳐 일러스트 — 겹쳐 놓은 곡선형 골판지 스크래쳐 두 개" width="800" height="600" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="icon" aria-hidden="true">
             <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -325,11 +372,12 @@
         <h2>블루펫 고양이 커브형 스크래쳐</h2>
         <p class="opt">혼합색상 · 2개</p>
         <p class="why">긁고 눕기 좋은 곡선형 스크래쳐, 2개 세트.</p>
-        <p class="price"><strong>14,950</strong>원 <span class="basis">기준</span></p>
+        <p class="price"><span class="was">원래 <s>15,530원</s></span><span class="arrow" aria-hidden="true">→</span><span class="now"><strong>14,950</strong>원</span> <span class="basis">기준</span> <span class="off">4% 할인</span></p>
         <a class="btn" href="https://link.coupang.com/a/jSaSTvgn7c" target="_blank" rel="nofollow sponsored noopener">쿠팡에서 보기</a>
       </article>
 
       <article class="card">
+        <img class="card-img" src="img/feeder.jpg" alt="급식기·급수기 세트 일러스트 — 사료통과 물통이 달린 베이지색 급식기·급수기" width="800" height="600" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="icon" aria-hidden="true">
             <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -348,6 +396,7 @@
       </article>
 
       <article class="card">
+        <img class="card-img" src="img/brush.jpg" alt="언더코트 브러쉬 일러스트 — 노란색 손잡이 브러시와 빠진 털 뭉치" width="800" height="600" loading="lazy" decoding="async">
         <div class="card-top">
           <span class="icon" aria-hidden="true">
             <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -360,14 +409,14 @@
         <h2>반려동물 언더코트 브러쉬</h2>
         <p class="opt">옐로우 · 1개</p>
         <p class="why">죽은 털을 쏙쏙 빗어 내는 미용 브러시.</p>
-        <p class="price"><strong>8,900</strong>원 <span class="basis">기준</span></p>
+        <p class="price"><span class="was">원래 <s>9,890원</s></span><span class="arrow" aria-hidden="true">→</span><span class="now"><strong>8,900</strong>원</span> <span class="basis">기준</span> <span class="off">10% 할인</span></p>
         <a class="btn" href="https://link.coupang.com/a/jSaXbCpg3U" target="_blank" rel="nofollow sponsored noopener">쿠팡에서 보기</a>
       </article>
 
     </section>
 
     <section class="info" aria-label="안내">
-      <p>가격은 2026년 12월 29일 확인 기준이에요. 옵션·쿠폰·카드 할인에 따라 달라질 수 있어요.</p>
+      <p>가격은 2026년 12월 29일 확인 기준이고, 할인 전 정가는 2026년 12월 31일 확인 기준이에요. 옵션·쿠폰·카드 할인에 따라 달라질 수 있어요.</p>
       <p>배송·재고·최종 결제 금액은 쿠팡 상품 페이지에서 확인해 주세요.</p>
     </section>
   </main>
